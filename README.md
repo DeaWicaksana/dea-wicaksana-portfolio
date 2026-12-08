@@ -7,6 +7,7 @@ Interior and spatial design concepts for homes, children's rooms and hospitality
 
 ## Selected work
 
+- [Sage Harmony — KB/TK Pratama Widyalaya Mulawarman, Samarinda](https://deawicaksana.id/2026/12/08/sage-harmony-konsep-renovasi-kb-tk-pratama-widyalaya-mulawarman/) — renovation concept, in progress
 - [CAVORA Hostel](https://deawicaksana.id/2026/11/12/cavora-hostel-menginap-di-dalam-goa/) — concept design proposal
 - [CAVORA Smart Bathroom](https://deawicaksana.id/2026/11/15/cavora-smart-bathroom-the-private-escape-bathroom/) — built project
 - [PRIMAL 1 — Private Residence](https://deawicaksana.id/2026/10/27/primal-1-private-residence/) — for Mr. Danylo Weiss · 🎬 [concept art reel](https://www.instagram.com/reel/DfI6B0hhyOZ/)
@@ -19,6 +20,18 @@ Interior and spatial design concepts for homes, children's rooms and hospitality
 - [Toilet Renovation — SPBU DODO 64.751.13, Samarinda](https://deawicaksana.id/redesign-toilet-spbu-modern-elegant-warm-concept/) — built project
 
 More work on [deawicaksana.id](https://deawicaksana.id).
+
+## Sage Harmony — KB/TK Pratama Widyalaya Mulawarman
+
+📍 Samarinda, Kalimantan Timur · In progress, target completion end of December 2026
+
+A renovation concept for a kindergarten. This part covers the covered outdoor play area and the parents' waiting room: 13.50 × 6.00 m (81 m²), flowing from active play to a calm waiting corner, so parents can watch their children from their seats. The existing slide, swings, seesaw and merry-go-round are kept and refurbished; the old concrete floor gets an anti-slip epoxy system in sage green and cream, with a warm built-in bench, WPC wood accents and LED lighting in the waiting room.
+
+![Sage Harmony — outdoor play area and parents' waiting room, by Dea Wicaksana](images/sage-harmony-tk-pwm-cover.jpg)
+
+![Sage Harmony — concept board by Dea Wicaksana](images/sage-harmony-tk-pwm-concept-board.jpg)
+
+*Concept design, work in progress.* Read more: [Sage Harmony on deawicaksana.id](https://deawicaksana.id/2026/12/08/sage-harmony-konsep-renovasi-kb-tk-pratama-widyalaya-mulawarman/)
 
 ## CAVORA Hostel
 
