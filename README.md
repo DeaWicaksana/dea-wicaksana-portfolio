@@ -9,7 +9,7 @@ Interior and spatial design concepts for homes, children's rooms and hospitality
 
 - [DW \| MM Library & Café](https://deawicaksana.id/2026/12/10/dw-mm-library-cafe-ruang-baca-yang-menginspirasi/) — concept design · 🎬 [concept reel](https://www.instagram.com/reel/DgxOx3WSz0y/)
 - [Sage Harmony — KB/TK Pratama Widyalaya Mulawarman, Samarinda](https://deawicaksana.id/2026/12/08/sage-harmony-konsep-renovasi-kb-tk-pratama-widyalaya-mulawarman/) — renovation concept, in progress
-- [CAVORA Hostel](https://deawicaksana.id/2026/11/12/cavora-hostel-menginap-di-dalam-goa/) — concept design proposal
+- [CAVORA Hostel](https://deawicaksana.id/2026/11/12/cavora-hostel-menginap-di-dalam-goa/) — concept design proposal · 🎬 [concept reel](https://www.instagram.com/reel/Dfrkhxih4SR/)
 - [CAVORA Smart Bathroom](https://deawicaksana.id/2026/11/15/cavora-smart-bathroom-the-private-escape-bathroom/) — built project
 - [PRIMAL 1 — Private Residence](https://deawicaksana.id/2026/10/27/primal-1-private-residence/) — for Mr. Danylo Weiss · 🎬 [concept art reel](https://www.instagram.com/reel/DfI6B0hhyOZ/)
 - [MGL Hostel and Suite — Puerto Vallarta, México](https://deawicaksana.id/2026/10/16/mgl-hostel-and-suite-puerto-vallarta/)
