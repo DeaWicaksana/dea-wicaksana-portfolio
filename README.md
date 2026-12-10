@@ -7,6 +7,7 @@ Interior and spatial design concepts for homes, children's rooms and hospitality
 
 ## Selected work
 
+- [DW \| MM Library & Café](https://deawicaksana.id/2026/12/10/dw-mm-library-cafe-ruang-baca-yang-menginspirasi/) — concept design
 - [Sage Harmony — KB/TK Pratama Widyalaya Mulawarman, Samarinda](https://deawicaksana.id/2026/12/08/sage-harmony-konsep-renovasi-kb-tk-pratama-widyalaya-mulawarman/) — renovation concept, in progress
 - [CAVORA Hostel](https://deawicaksana.id/2026/11/12/cavora-hostel-menginap-di-dalam-goa/) — concept design proposal
 - [CAVORA Smart Bathroom](https://deawicaksana.id/2026/11/15/cavora-smart-bathroom-the-private-escape-bathroom/) — built project
@@ -20,6 +21,18 @@ Interior and spatial design concepts for homes, children's rooms and hospitality
 - [Toilet Renovation — SPBU DODO 64.751.13, Samarinda](https://deawicaksana.id/redesign-toilet-spbu-modern-elegant-warm-concept/) — built project
 
 More work on [deawicaksana.id](https://deawicaksana.id).
+
+## DW | MM Library & Café
+
+*Read · Study · Create · Connect*
+
+A library and café concept designed as a place to read, study, create and meet. Flowing white curves open like the pages of a book, with a curved glass wall, wood louvers and hanging plants. Inside, the higher the floor, the quieter it gets: the main library and café on the ground floor, separated by an indoor garden that buffers sound; a mezzanine reading lounge and collection on the first floor; focus rooms and quiet study on the second. Circular reading pods offer a private corner, in a palette of ivory, sand beige, natural oak and earth brown.
+
+![DW | MM Library & Café — facade, concept design by Dea Wicaksana](images/dwmm-library-cafe-cover.jpg)
+
+![DW | MM Library & Café — concept board by Dea Wicaksana](images/dwmm-library-cafe-concept-board.jpg)
+
+*Concept design.* Read more: [DW \| MM Library & Café on deawicaksana.id](https://deawicaksana.id/2026/12/10/dw-mm-library-cafe-ruang-baca-yang-menginspirasi/)
 
 ## Sage Harmony — KB/TK Pratama Widyalaya Mulawarman
 
