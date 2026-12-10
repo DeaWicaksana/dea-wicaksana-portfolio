@@ -32,6 +32,12 @@ A library and café concept designed as a place to read, study, create and meet.
 
 ![DW | MM Library & Café — concept board by Dea Wicaksana](images/dwmm-library-cafe-concept-board.jpg)
 
+![DW | MM Library & Café — concept sketch by Dea Wicaksana](images/dwmm-library-cafe-sketch.jpg)
+
+**Scan & Go** — visitors choose a destination on a self-service screen, scan a QR code and follow the map on their phone. *Concept illustration, with on-screen text in Indonesian; the QR code is a sample.*
+
+![DW | MM Library & Café — Scan & Go digital wayfinding concept by Dea Wicaksana](images/dwmm-library-cafe-scan-and-go.jpg)
+
 *Concept design.* Read more: [DW \| MM Library & Café on deawicaksana.id](https://deawicaksana.id/2026/12/10/dw-mm-library-cafe-ruang-baca-yang-menginspirasi/)
 
 ## Sage Harmony — KB/TK Pratama Widyalaya Mulawarman
