@@ -29,6 +29,8 @@ More work on [deawicaksana.id](https://deawicaksana.id).
 
 A long-stay guest house concept for professionals on assignment in energy, mining, construction, healthcare and remote work. Sixteen private rooms in two types: 8 Professional Single Rooms (±18–20 m²) and 8 Professional Kitchen Suites (±24–28 m²) with a pantry and dining table. The ground floor is given to shared spaces: Lobby & Reception, Co-working Lounge, Meeting Room, TV Social Lounge, Laundry Room and a Reading Garden, with basement parking, a lift and 24/7 CCTV. The number 8 stands for abundance of knowledge, connection and prosperity; the 6 outdoor parking spaces for care and growth. Palette: charcoal black, concrete grey, warm greige, natural oak, champagne gold and soft ivory.
 
+![DW Guest House — night render, concept design by Dea Wicaksana](images/dw-guest-house-portfolio-cover.jpg)
+
 ![DW Guest House — facade sketch, concept design by Dea Wicaksana](images/dw-guest-house-cover.jpg)
 
 ![DW Guest House — concept board with floor plans by Dea Wicaksana](images/dw-guest-house-concept-board.jpg)
